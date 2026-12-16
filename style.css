@@ -24,6 +24,7 @@
     gap: 4px;
     color: #71717a;
     padding: 20px;
+    flex: 1;
 }
 
 .menubar_icon{
