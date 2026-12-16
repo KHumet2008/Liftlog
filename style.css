@@ -1,11 +1,16 @@
 *{
     box-sizing: border-box;
-    background-color: rgb(16 17 18);
+    font-family: Inter, sans-serif;
+    margin: 0;
 }
 
 html, body {
     touch-action: manipulation;
-  }
+}
+
+body {
+    background-color: rgb(16 17 18);
+}
 
 .menubar{
     align-items: center;
@@ -16,7 +21,7 @@ html, body {
     bottom: 0;
     left: 0;
     right: 0;
-    border-top: 1px solid #71717a;
+    border-top: 1px solid #71717a4a;
 }
 
 .menubar_tab{
@@ -34,10 +39,67 @@ html, body {
 
 .menubar_tab.active{
     color: #a3e635;
-    filter: drop-shadow;
+    filter: drop-shadow(0 0 6px rgb(163 230 53 / 60%));
 }
 
 .menubar_icon{
     width: 30px;
     height: 30px;
+}
+
+
+
+.page{
+    padding: 50px 3vw;
+}
+
+.workout_header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.workout_header_text{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.workout_date{
+    color: #a3e635;
+    font-size: 20px;
+    letter-spacing: 0.15em;
+
+}
+
+.workout_day{
+    color: #F4F4F5;
+}
+
+.workout_musclegroup{
+    color: #71717a;
+}
+
+.workout_buttons{
+    display: flex;
+    gap: 10px;
+}
+
+.workout_button{
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    border: 1px solid #71717a5a;
+    color: #71717a;
+    transition: color 0.2s ease, background-color 0.2s ease;
+    font-size: 17px;
+    font-weight: 700;
+    background-color: rgb(16 17 18);
+}
+
+.workout_button.active{
+    background-color: #a3e635;
+    color: black;
+    filter: drop-shadow(0 0 6px rgb(163 230 53 / 60%));
+    border: none;
 }

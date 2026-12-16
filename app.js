@@ -17,6 +17,32 @@ for (const button of buttons) {
     })
 }
 
+const workout_header_buttons = document.querySelectorAll(".workout_button")
+const dayTitle = document.getElementById("day-title")
+const muscleGroup = document.getElementById("muscle-group")
+const days = {
+    A: "Груди/Спина",
+    B: "Ноги/Плечі",
+    C: "Руки/Кор",
+};
+
+for (const button of workout_header_buttons) {
+    button.addEventListener("click",() => {
+        for (const b of workout_header_buttons) {
+            b.classList.remove("active");
+        }
+        button.classList.add("active");
+        
+        const day = button.dataset.day;
+        dayTitle.textContent = "День " + day
+        muscleGroup.textContent = days[day]
+    })
+}
+
+
+
+
+
 
 
 

@@ -4,11 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <title>Gym_App</title>
 </head>
 <body>
     <nav class="menubar">
-        <button class="menubar_tab" data-target="workout">
+        <button class="menubar_tab active" data-target="workout">
             <svg class="menubar_icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/>
                 <path d="M4 9h2v6H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1ZM20 9h-2v6h2a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1Z"/>
@@ -31,13 +34,24 @@
         </button>
     </nav>
     <section id="workout" class="page">
-        <h1>Тренування</h1>
+        <div class="workout_header">
+            <div class="workout_header_text">
+                <p class="workout_date">сьогодні</p>
+                <h1 class="workout_day" id="day-title">День А</h1>
+                <p class="workout_musclegroup" id="muscle-group">Груди/Спина</p>
+            </div>
+            <div class="workout_buttons">
+                <button class="workout_button active" data-day="A">A</button>
+                <button class="workout_button" data-day="B">B</button>
+                <button class="workout_button" data-day="C">C</button>
+            </div>
+        </div>
     </section>
     <section id="program" class="page" hidden>
-        <h1>Програма</h1>
+        <h1></h1>
     </section>
     <section id="progress" class="page" hidden>
-        <h1>Прогрес</h1>
+        <h1></h1>
     </section>
 
     <script src="app.js"></script>
