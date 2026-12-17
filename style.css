@@ -127,6 +127,12 @@ body {
     padding: 20px;
 }
 
+.day_program{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
 .exercise_header{
     display: flex;
     flex-direction: column;
