@@ -12,6 +12,10 @@ body {
     background-color: rgb(16 17 18);
 }
 
+[hidden] {
+    display: none !important;
+}
+
 .menubar{
     align-items: center;
     justify-content: space-between;
@@ -32,8 +36,8 @@ body {
     border: none;
     gap: 4px;
     color: #71717a;
-    padding: 20px;
     flex: 1;
+    padding: 20px 0;
     transition: color 0.2s ease, background-color 0.2s ease;
     -webkit-tap-highlight-color: transparent;
 }
@@ -52,6 +56,9 @@ body {
 
 .page{
     padding: 20px 5vw 100px 5vw;
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
     
 }
 
@@ -107,6 +114,93 @@ body {
     filter: drop-shadow(0 0 6px rgb(163 230 53 / 60%));
     border-color: transparent;
 }
+
+.exercise{
+    border: 1px solid #71717a5a;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.exercise_header{
+    display: flex;
+    flex-direction: column;
+}
+
+.exercise_name{
+    color: #F4F4F5;
+
+}
+
+.exercise_info{
+    color: #71717a;
+}
+
+
+.set_row{
+    display: grid;
+    grid-template-columns: 24px 1fr 1fr 32px;
+    gap: 10px;
+    align-items: center;
+}
+
+.set_row p{
+    color: #71717a;
+    font-weight: 500;
+}
+
+.set_row > :nth-child(1),
+.set_row > :nth-child(4){
+    text-align: center;
+}
+
+.set_row span{
+    color: #71717a;
+    font-weight: 500;
+}
+
+.set_row input{
+    background-color: rgb(16 17 18);
+    border: 1px solid #71717a5a;
+    border-radius: 10px;
+    height: 40px;
+    width: 100%;
+    color: #F4F4F5;
+    font: inherit;
+    font-weight: 300;
+}
+
+.set_row input[type="checkbox"]{
+    appearance: none;
+    width: 40px;
+    justify-self: center;
+    cursor: pointer;
+}
+.set_row input[type="checkbox"]:checked{
+    background-color: #a3e635; 
+    filter: drop-shadow(0 0 6px rgb(163 230 53 / 60%));
+    border-color: transparent;
+    background-image: url("icons/check.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 70%;
+}
+
+.set_row input[type="number"]::-webkit-inner-spin-button,
+.set_row input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+
+
+
+
+
+
+
 
 @media(max-width:550px) {
     .workout_header{
