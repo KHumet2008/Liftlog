@@ -20,10 +20,13 @@ for (const button of buttons) {
 const workout_header_buttons = document.querySelectorAll(".workout_button")
 const dayTitle = document.getElementById("day-title")
 const muscleGroup = document.getElementById("muscle-group")
+const todayDate = document.getElementById("workout_date")
+const today = new Date()
 const days = {
-    A: "Груди/Спина",
-    B: "Ноги/Плечі",
-    C: "Руки/Кор",
+    A: "Верх (Груди, Спина, Руки, плечі)",
+    B: "Низ (Ноги, Сідниці, Прес)",
+    C: "Верх (Груди, Спина, Руки, плечі)",
+    D: "Низ (Ноги, Сідниці, Прес)",
 };
 
 for (const button of workout_header_buttons) {
@@ -39,12 +42,4 @@ for (const button of workout_header_buttons) {
     })
 }
 
-
-
-
-
-
-
-
-
-
+todayDate.textContent = today.toLocaleDateString("uk-UA", {weekday: "long", day: "numeric", month: "long"})
