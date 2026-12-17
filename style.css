@@ -6,10 +6,12 @@
 
 html, body {
     touch-action: manipulation;
+    scrollbar-gutter: stable;
 }
 
 body {
     background-color: rgb(16 17 18);
+    padding-top: 30px;
 }
 
 [hidden] {
@@ -26,6 +28,7 @@ body {
     left: 0;
     right: 0;
     border-top: 1px solid #71717a4a;
+    background-color: rgb(16 17 18);
 }
 
 .menubar_tab{
@@ -169,7 +172,14 @@ body {
     width: 100%;
     color: #F4F4F5;
     font: inherit;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.set_row input[type="number"]::placeholder{
     font-weight: 300;
+    color: #71717a8a;
+    font-size: 16px;
 }
 
 .set_row input[type="checkbox"]{
