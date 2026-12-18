@@ -125,6 +125,22 @@ body {
     flex-direction: column;
     gap: 20px;
     padding: 20px;
+    transition: border-color 0.2s;
+    
+
+}
+
+.exercise.in_progress{
+    border-color: #a3e635;
+}
+
+.exercise.done{
+    border-color: #2ac6515a;
+    opacity: 0.5;
+}
+
+.exercise.done h3{
+    text-decoration: line-through;
 }
 
 .day_program{

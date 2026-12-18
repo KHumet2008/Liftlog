@@ -54,3 +54,51 @@ for (const button of workout_header_buttons) {
 }
 
 todayDate.textContent = today.toLocaleDateString("uk-UA", {weekday: "long", day: "numeric", month: "long"})
+
+
+const checkBox = document.querySelectorAll("input[type='checkbox']");
+
+for(const check of checkBox){
+    check.addEventListener("change", () => {
+        console.log("checked", check.checked);
+        const card = check.closest(".exercise")
+        console.log(card)
+        
+        const checkboxes = card.querySelectorAll("input[type='checkbox']")
+        let allDone = true
+        for(const c of checkboxes){
+            if(c.checked){
+                continue;
+            }
+
+            else{
+                allDone = false;
+            }
+        }
+        console.log(allDone)
+        if(allDone){
+            card.classList.add("done")
+        }
+
+        else{
+            card.classList.remove("done")
+        }
+        
+        let inProgress = 0
+        for(const c of checkboxes){
+            if(c.checked){
+                inProgress+=1
+            }
+            else{
+                continue;
+            }
+        }
+        if(inProgress > 0 && allDone === false){
+            card.classList.add("in_progress")
+        }
+
+        else{
+            card.classList.remove("in_progress")
+        }
+    })
+}
