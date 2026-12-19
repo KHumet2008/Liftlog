@@ -227,8 +227,38 @@ body {
 }
 
 
+.progressbar_card{
+    border: 1px solid #71717a5a;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
 
+.progressbar_text{
+    display: flex;
+    justify-content: space-between;
+}
 
+.progressbar_text p{
+    color: #71717a;
+}
+
+.progressbar_gray{
+    width: 100%;
+    border-radius: 10px;
+    height: 10px;
+    background-color: #71717a3a;
+}
+
+.progressbar_lime{
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s ease;
+    background-color: #a3e635;
+    border-radius: 10px;
+}
 
 
 

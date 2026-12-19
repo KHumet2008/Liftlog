@@ -37,8 +37,6 @@ for (const button of workout_header_buttons) {
         }
         button.classList.add("active");
         
-        
-
 
         const day = button.dataset.day;
         dayTitle.textContent = "День " + day
@@ -100,5 +98,15 @@ for(const check of checkBox){
         else{
             card.classList.remove("in_progress")
         }
+
+        const workoutDay = card.closest(".day_program")
+        const doneCount = workoutDay.querySelectorAll(".exercise.done").length
+        const allCount = workoutDay.querySelectorAll(".exercise").length
+        const progressline = workoutDay.querySelector(".progressbar_lime")
+        const doneCountP = workoutDay.querySelector(".progress_counter")
+        progressline.style.width = (doneCount/allCount) * 100 + "%"
+
+        doneCountP.textContent = doneCount + "/" + allCount + " вправ"
+
     })
 }
