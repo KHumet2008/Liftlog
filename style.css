@@ -29,6 +29,7 @@ body {
     right: 0;
     border-top: 1px solid #71717a4a;
     background-color: rgb(16 17 18);
+    z-index: 100;
 }
 
 .menubar_tab{
