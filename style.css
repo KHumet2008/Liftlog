@@ -275,9 +275,10 @@ body {
 
 .end_workout{
     background-color: #a3e635;
-    border: 1px solid;
     height: 60px;
     border-radius: 10px;
+    border: none;
+    color: rgb(16 17 18);
 }
 
 .end_workout.clicked{
