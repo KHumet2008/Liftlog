@@ -163,6 +163,19 @@ body {
     color: #71717a;
 }
 
+.set_row_labels{
+    display: grid;
+    grid-template-columns: 24px 1fr 1fr 32px;
+    gap: 10px;
+    align-items: center;
+    color: #71717a;
+    font-weight: 500;
+}
+
+.set_row_labels > :nth-child(1),
+.set_row_labels > :nth-child(4){
+    text-align: center;
+}
 
 .set_row{
     display: grid;
@@ -258,6 +271,17 @@ body {
     transition: width 0.3s ease;
     background-color: #a3e635;
     border-radius: 10px;
+}
+
+.end_workout{
+    background-color: #a3e635;
+    border: 1px solid;
+    height: 60px;
+    border-radius: 10px;
+}
+
+.end_workout.clicked{
+    background-color: #b9f854;
 }
 
 

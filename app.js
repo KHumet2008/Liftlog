@@ -110,3 +110,72 @@ for(const check of checkBox){
 
     })
 }
+
+const endWorkoutBtns = document.querySelectorAll(".end_workout");
+for(const btn of endWorkoutBtns){
+    btn.addEventListener("click", () =>{
+        const findWorkout = btn.closest(".day_program");
+        const cards = findWorkout.querySelectorAll(".exercise")
+        const checkboxes = findWorkout.querySelectorAll("input[type='checkbox']")
+        const inputs = findWorkout.querySelectorAll("input[type='number']")
+        const exerciseCount = cards.length
+        const exerciseCounter = findWorkout.querySelector(".progress_counter")
+        const progressbar = findWorkout.querySelector(".progressbar_lime")
+        const workoutResults = []
+        
+        for(const c of cards){
+            if(c.classList.contains("done") || c.classList.contains("in_progress")){
+                const exerciseName = c.querySelector(".exercise_name")
+                const sets = []
+                const cardRows = c.querySelectorAll(".set_row")
+                for(const row of cardRows){
+                    const checkbox = row.querySelector("[type='checkbox']")
+                    if(checkbox.checked){
+                        const rowWeight = row.querySelector(".weight")
+                        const rowRep = row.querySelector(".rep")
+                        sets.push({ weight: Number(rowWeight.value), reps: Number(rowRep.value) });
+                        
+                    }
+                }
+                workoutResults.push({ name: exerciseName.textContent, sets: sets });
+            }
+            
+            c.classList.remove("done")
+            c.classList.remove("in_progress")
+            
+        }
+
+        let message = "Тренування: "
+        const today = new Date().toLocaleDateString("uk-UA");
+        let day = findWorkout.id
+        day = day.replace("day_", "")
+        message += today + ", День " + day + "\n\n";
+
+        for(const exercise of workoutResults){
+            message += exercise.name + ":" + "\n"
+
+            for(const set of exercise.sets){
+                message += set.weight + "кг x " + set.reps + "\n"
+            }
+            message += "\n"
+        }
+        console.log(message)
+        
+        if(workoutResults.length > 0){
+            const encodedMessage = encodeURIComponent(message);
+            window.open(`https://t.me/share/url?url=${encodedMessage}`);
+        }
+
+        for(const c of checkboxes){
+            c.checked = false;
+        }
+
+        for(const i of inputs){
+            i.value = "";
+        }
+
+        exerciseCounter.textContent = "0/" + exerciseCount + " вправ"
+
+        progressbar.style.width = "0%"
+    })
+}
