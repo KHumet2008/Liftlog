@@ -14,6 +14,7 @@ for (const button of buttons) {
 
         const target = document.getElementById(button.dataset.target)
         target.hidden = false;
+        window.scrollTo(0, 0);
     })
 }
 
@@ -177,5 +178,19 @@ for(const btn of endWorkoutBtns){
         exerciseCounter.textContent = "0/" + exerciseCount + " вправ"
 
         progressbar.style.width = "0%"
+    })
+}
+
+const programCardBtns = document.querySelectorAll(".start_workout_btn")
+
+for(const btn of programCardBtns){
+    btn.addEventListener("click", () => {
+        const day = btn.dataset.day
+        console.log(day)
+        const menuBtns = document.querySelector(".menubar_tab[data-target='workout']")
+        const programBtns = document.querySelector(`.workout_button[data-day="${day}"]`)
+        console.log(menuBtns, programBtns)
+        menuBtns.click()
+        programBtns.click()
     })
 }
