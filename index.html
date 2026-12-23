@@ -36,7 +36,7 @@
             <span>Прогрес</span>
         </button>
     </nav>
-    <section id="workout" class="page">
+    <section id="workout" class="page" hidden>
         <div class="workout_header">
             <div class="workout_header_text">
                 <p class="workout_date" id="workout_date">сьогодні</p>
@@ -923,10 +923,229 @@
             <button class="end_workout">Завершити Тренування</button>
         </section>   
     </section>
-    <section id="program" class="page" hidden>
-        <h1></h1>
+    <section id="program" class="page">
+        <div class="programs_header_text">
+            <h1 class="programs_header_title">Твоя програма</h1>
+            <p class="programs_header_subtext">Чотири дні: чергуй тренування верху і низу</p>
+        </div>
+        <article class="programs_card">
+            <div class="programs_card_text">
+                <div class="programs_card_text_info">
+                    <p class="programs_card_text_info_training">Тренування 1</p>
+                    <p class="programs_card_text_info_day">День A</p>
+                    <p class="programs_card_text_info_musclegroup">Верх (груди, спина, плечі, руки)</p>
+                </div>
+                <div class="programs_card_text_info_number">
+                    <span>01</span>
+                </div>
+            </div>
+            <ol class="programs_card_list">
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Жим гантелей лежачи</span>
+                        <span class="programs_card_list_exercise_info">4 х 6-10, Відпочинок 2-3 хв</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Вертикальна тяга широким хватом</span>
+                        <span class="programs_card_list_exercise_info">4 × 8–12 · Відпочинок 2 хв</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Тяга штанги в нахилі</span>
+                        <span class="programs_card_list_exercise_info">3 × 8–12 · Відпочинок 90 с</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Жим гантелей сидячи</span>
+                        <span class="programs_card_list_exercise_info">3 × 8–12, Відпочинок 90 с</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Махи гантелями в сторони
+                        </span>
+                        <span class="programs_card_list_exercise_info">3 × 12–20, Відпочинок 60 с
+                        </span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Згинання рук з гантелями
+                        </span>
+                        <span class="programs_card_list_exercise_info">3 × 10–15, Відпочинок 60 с
+                        </span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Французький жим гантелею з-за голови
+                        </span>
+                        <span class="programs_card_list_exercise_info">3 × 10–15, Відпочинок 60 с
+                        </span>
+                    </div>
+                </li>
+            </ol>
+            <button class="start_workout_btn">Почати</button>
+        </article>
+        <article class="programs_card">
+            <div class="programs_card_text">
+                <div class="programs_card_text_info">
+                    <p class="programs_card_text_info_training">Тренування 2</p>
+                    <p class="programs_card_text_info_day">День B</p>
+                    <p class="programs_card_text_info_musclegroup">Низ (ноги, сідниці, прес)</p>
+                </div>
+                <div class="programs_card_text_info_number">
+                    <span>02</span>
+                </div>
+            </div>
+            <ol class="programs_card_list">
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Присід з гантелями на станку</span>
+                        <span class="programs_card_list_exercise_info">4 × 8–12 · Відпочинок 2–3 хв</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Румунська тяга з гантелями</span>
+                        <span class="programs_card_list_exercise_info">4 × 8–12 · Відпочинок 2 хв</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Болгарські випади</span>
+                        <span class="programs_card_list_exercise_info">3 × 8–12 на ногу · Відпочинок 90 с</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Підйоми на носки з гантелями</span>
+                        <span class="programs_card_list_exercise_info">4 × 12–20 · Відпочинок 60 с</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Планка</span>
+                        <span class="programs_card_list_exercise_info">3 × 30–60 с · Відпочинок 60 с</span>
+                    </div>
+                </li>
+            </ol>
+            <button class="start_workout_btn">Почати</button>
+        </article>
+        <article class="programs_card">
+            <div class="programs_card_text">
+                <div class="programs_card_text_info">
+                    <p class="programs_card_text_info_training">Тренування 3</p>
+                    <p class="programs_card_text_info_day">День C</p>
+                    <p class="programs_card_text_info_musclegroup">Верх (груди, спина, плечі, руки)</p>
+                </div>
+                <div class="programs_card_text_info_number">
+                    <span>03</span>
+                </div>
+            </div>
+            <ol class="programs_card_list">
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Жим гантелей на похилій лавці</span>
+                        <span class="programs_card_list_exercise_info">4 × 8–12 · Відпочинок 2 хв</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Вертикальна тяга вузьким / зворотним хватом</span>
+                        <span class="programs_card_list_exercise_info">4 × 8–12 · Відпочинок 2 хв</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Тяга двох гантелей у нахилі</span>
+                        <span class="programs_card_list_exercise_info">3 × 10–12 · Відпочинок 90 с</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Махи гантелями в сторони</span>
+                        <span class="programs_card_list_exercise_info">3 × 12–20 · Відпочинок 60 с</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Зворотні махи в нахилі</span>
+                        <span class="programs_card_list_exercise_info">3 × 15–20 · Відпочинок 60 с</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Молоткові згинання</span>
+                        <span class="programs_card_list_exercise_info">3 × 10–12 · Відпочинок 60 с</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Розгинання рук на верхньому блоці</span>
+                        <span class="programs_card_list_exercise_info">3 × 10–15 · Відпочинок 60 с</span>
+                    </div>
+                </li>
+            </ol>
+            <button class="start_workout_btn">Почати</button>
+        </article>
+        <article class="programs_card">
+            <div class="programs_card_text">
+                <div class="programs_card_text_info">
+                    <p class="programs_card_text_info_training">Тренування 4</p>
+                    <p class="programs_card_text_info_day">День D</p>
+                    <p class="programs_card_text_info_musclegroup">Низ (ноги, сідниці, прес)</p>
+                </div>
+                <div class="programs_card_text_info_number">
+                    <span>04</span>
+                </div>
+            </div>
+            <ol class="programs_card_list">
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Присід з гантелями на станку з паузою</span>
+                        <span class="programs_card_list_exercise_info">3 × 10–15 · Відпочинок 2 хв</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Сідничний місток з гантелею</span>
+                        <span class="programs_card_list_exercise_info">4 × 8–12 · Відпочинок 90 с</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Зашагування на лавку з гантелями</span>
+                        <span class="programs_card_list_exercise_info">3 × 10 на ногу · Відпочинок 90 с</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Румунська тяга на одній нозі</span>
+                        <span class="programs_card_list_exercise_info">3 × 8–10 на ногу · Відпочинок 90 с</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Підйоми на носки на одній нозі</span>
+                        <span class="programs_card_list_exercise_info">3 × 10–15 на ногу · Відпочинок 60 с</span>
+                    </div>
+                </li>
+                <li class="programs_card_list_position">
+                    <div class="programs_card_list_text">
+                        <span class="programs_card_list_exercise_name">Скручування на лавці</span>
+                        <span class="programs_card_list_exercise_info">3 × 12–20 · Відпочинок 60 с</span>
+                    </div>
+                </li>
+            </ol>
+            <button class="start_workout_btn">Почати</button>
+        </article>
     </section>
-    <section id="progress" class="page" hidden>
+    <section id="progress" class="page"hidden>
         <h1></h1>
     </section>
 

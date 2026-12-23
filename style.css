@@ -290,6 +290,84 @@ body {
 
 
 
+/* Стилі для відділу програм */
+
+.programs_card{
+    padding: 20px;
+    border: 1px solid #71717a4a;
+    border-radius: 10px;
+}
+
+.programs_header_text{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.programs_header_title{
+    color: #F4F4F5;
+}
+
+.programs_header_subtext{
+    color: #71717a;
+}
+
+.programs_card_text_info_training{
+    color: #a3e635;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.programs_card_text_info_day{
+    font-weight: 900;
+    color: #F4F4F5;
+    font-size: 24px;
+}
+
+.programs_card_text_info_musclegroup{
+    color: #71717a;
+}
+
+.programs_card_list_position{
+    border-bottom: 1px solid #71717a4a;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}
+
+.programs_card_list_position::marker {
+    color: #71717a;
+    font-weight: 700;
+}
+
+
+.programs_card_list_text{
+    display: flex;
+    flex-direction: column;
+}
+
+.programs_card_list_exercise_name{
+    font-size: 16px;
+    color: #F4F4F5;
+}
+
+.programs_card_list_exercise_info{
+    color: #71717a;
+}
+
+.start_workout_btn{
+    width: 100%;
+    height: 50px;
+    border: 1px solid #71717a4a;
+    border-radius: 10px;
+    background-color: rgb(16 17 18);
+    color: #71717a;
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+
+
 
 
 @media(max-width:550px) {
